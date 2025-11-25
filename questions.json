@@ -1,0 +1,122 @@
+{
+  "heading": "Literary Devices Part 1",
+  "topics": [
+    {
+      "heading": "Literary Devices Part 1",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Identify the literary device used in the line below:<br> \"He carried a peaceful rage within him as he walked into the council chamber.\""],
+    "options": [
+      { "text": "Paradox" },
+      { "text": "Irony" },
+      { "text": "Allusion" },
+      { "text": "Oxymoron" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which sentence contains an allusion?"],
+    "options": [
+      { "text": "“Her room was a frozen desert during winter.”" },
+      { "text": "“He was a real Romeo when he talked to her.”" },
+      { "text": "“The wind pushed angrily against the windows.”" },
+      { "text": "“The silence grew heavier as the night deepened.”" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which option demonstrates irony?"],
+    "options": [
+      { "text": "The weather reporter got caught in a sudden storm without an umbrella." },
+      { "text": "The candles flickered with nervous excitement." },
+      { "text": "His smile was a broken shield hiding fear." },
+      { "text": "She heard a loud whisper from across the field." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Pick the sentence containing a paradox:"],
+    "options": [
+      { "text": "The more he tried to forget, the clearer the memory became." },
+      { "text": "Her laughter was sharp and piercing." },
+      { "text": "He held a tiny giant of a problem." },
+      { "text": "The fields stretched endlessly before them." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which of the following is NOT an example of allusion?"],
+    "options": [
+      { "text": "He faced the challenge with the patience of Job." },
+      { "text": "The moment felt like their own personal Waterloo." },
+      { "text": "She solved the puzzle with Herculean strength." },
+      { "text": "The sun glared down like a furious eye." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["Identify the literary device used:<br> \"She welcomed the uncomfortable comfort of returning home after years away.\""],
+    "options": [
+      { "text": "Irony" },
+      { "text": "Oxymoron" },
+      { "text": "Paradox" },
+      { "text": "Allusion" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which option contains irony?"],
+    "options": [
+      { "text": "The famous chef burned his own dinner." },
+      { "text": "He found cruel kindness in her refusal." },
+      { "text": "The faster he ran, the farther behind he felt." },
+      { "text": "She lived a lonely life." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Correctly identify the allusion in the following choices:"],
+    "options": [
+      { "text": "The argument grew into a storm that swallowed the room." },
+      { "text": "He carried himself like a modern-day Achilles." },
+      { "text": "The room exploded with a quiet shout." },
+      { "text": "Time tiptoed past them like a careful thief." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which sentence demonstrates a paradox?"],
+    "options": [
+      { "text": "He felt both invisible and painfully seen at the same moment." },
+      { "text": "The river whispered secrets to the passing wind." },
+      { "text": "Her determination was a burning glacier inside her." },
+      { "text": "She laughed with a soundless cry." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Identify the literary device:<br> \"He moved through the crowd with a calm panic as the news spread around him.\""],
+    "options": [
+      { "text": "Allusion" },
+      { "text": "Paradox" },
+      { "text": "Oxymoron" },
+      { "text": "Irony" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
